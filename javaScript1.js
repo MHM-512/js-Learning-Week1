@@ -82,3 +82,4 @@ const restBtnHandler = () => {
 againBtnEl.addEventListener('click', restBtnHandler);
 
 btnCheckEl.addEventListener('click', btnHandler);
+//---
